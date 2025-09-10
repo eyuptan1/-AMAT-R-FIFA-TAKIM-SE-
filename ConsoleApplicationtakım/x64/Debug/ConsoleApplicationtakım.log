@@ -1,0 +1,34 @@
+﻿  ConsoleApplicationtakım.cpp
+C:\Users\90552\OneDrive\Masaüstü\c++kodlarım\repos\ConsoleApplicationtakım\ConsoleApplicationtakım\ConsoleApplicationtakım.cpp(54,12): warning C4244: 'bağımsız değişken': 'time_t' - 'unsigned int' dönüşümü; veri kaybı olabilir
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103): warning C4244: 'bağımsız değişken': '_Ty' - 'float' dönüşümü; veri kaybı olabilir
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103): warning C4244:             _Ty=double
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103): warning C4244:         ]
+  ('ConsoleApplicationtakım.cpp' kaynak dosyası derleniyor)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xmemory(700,103):
+      şablon örneği oluşturma bağlamı (önce en eski olan)
+          C:\Users\90552\OneDrive\Masaüstü\c++kodlarım\repos\ConsoleApplicationtakım\ConsoleApplicationtakım\ConsoleApplicationtakım.cpp(57,8):
+          derlenen şablon işlevi 'void std::vector<Team,std::allocator<Team>>::emplace_back<const char(&)[12],double>(const char (&)[12],double &&)' örneği oluşturma başvurusuna bakın
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(858,24):
+          derlenen şablon işlevi '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<const char(&)[12],double>(const char (&)[12],double &&)' örneği oluşturma başvurusuna bakın
+          with
+          [
+              _Ty=Team
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(776,20):
+          derlenen şablon işlevi '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<const char(&)[12],double>(const char (&)[12],double &&)' örneği oluşturma başvurusuna bakın
+          with
+          [
+              _Ty=Team
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(794,27):
+          derlenen şablon işlevi 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,const char(&)[12],double>(_Alloc &,_Objty *const ,const char (&)[12],double &&)' örneği oluşturma başvurusuna bakın
+          with
+          [
+              _Alloc=std::allocator<Team>,
+              _Ty=Team,
+              _Objty=Team
+          ]
+  
+  ConsoleApplicationtakım.vcxproj -> C:\Users\90552\OneDrive\Masaüstü\c++kodlarım\repos\ConsoleApplicationtakım\x64\Debug\ConsoleApplicationtakım.exe
